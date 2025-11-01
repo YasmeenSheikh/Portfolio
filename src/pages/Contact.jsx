@@ -19,11 +19,11 @@ const Contact = () => {
               className="flex items-center gap-4 text-lg text-gray-200 hover:text-white transition"
             >
               <FaEnvelope size={22} />
-              <span>yasmeen@example.com</span>
+              <span>yy747864@gmail.com</span>
             </a>
 
             <a
-              href="https://github.com/"
+              href="https://github.com/YasmeenSheikh"
               target="_blank"
               rel="noreferrer"
               className="flex items-center gap-4 text-lg text-gray-200 hover:text-white transition"
@@ -33,7 +33,7 @@ const Contact = () => {
             </a>
 
             <a
-              href="https://linkedin.com/"
+              href="https://www.linkedin.com/in/yasmeensheikh?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
               target="_blank"
               rel="noreferrer"
               className="flex items-center gap-4 text-lg text-gray-200 hover:text-white transition"
